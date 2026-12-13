@@ -1,0 +1,11 @@
+.env*
+!.env.example
+node_modules/
+.vercel/
+*.png
+chrome-profile-*/
+*.bak
+status.json
+store-create.json
+__pycache__/
+*.pyc

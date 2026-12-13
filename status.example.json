@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-01-01 00:00 Asia/Taipei（範例，請由你的定時任務覆寫為真實狀態）",
+  "equity": 0,
+  "allTimePnl": 0,
+  "gap": 0,
+  "watch": [
+    "BTC",
+    "ETH"
+  ],
+  "position": null,
+  "orders": [],
+  "realizedCount": 0,
+  "realizedNet": 0,
+  "consecLosses": 0,
+  "trades": [],
+  "maxLoss": "範例：空倉無持倉，最大可能虧損 0 USDC",
+  "action": "範例文字：本輪不開單的原因寫在這裡。",
+  "scan": "範例文字：掃描範圍與結論。",
+  "nextGoal": "範例文字：下一合格進場條件。"
+}
